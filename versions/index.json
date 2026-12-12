@@ -1,6 +1,17 @@
 {
-  "latest": "20261209180158",
+  "latest": "20261211213626",
   "versions": [
+    {
+      "version": "20261211213626",
+      "channel": "latest",
+      "released": "2026-12-11T21:36:26Z",
+      "manifests": [
+        "digest.txt",
+        "digest2.txt",
+        "getdown.txt"
+      ],
+      "path": "versions/latest/20261211213626"
+    },
     {
       "version": "20261209180158",
       "channel": "latest",
