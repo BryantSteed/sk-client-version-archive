@@ -5,6 +5,7 @@ use read [`versions/index.json`](versions/index.json) instead.
 
 | Released (UTC) | Channel | Version | Manifests |
 |---|---|---|---|
+| 2026-12-16 21:55 | `latest` | `20261216215529` | digest, digest2, getdown |
 | 2026-12-16 17:07 | `latest` | `20261216170718` | digest, digest2, getdown |
 | 2026-12-15 16:07 | `latest` | `20261215160715` | digest, digest2, getdown |
 | 2026-12-11 21:36 | `latest` | `20261211213626` | digest, digest2, getdown |
