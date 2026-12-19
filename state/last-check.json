@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-18T16:49:21Z",
+  "checked_at": "2026-12-19T15:56:13Z",
   "channels": {
     "latest": {
-      "version": "20261216215529",
-      "status": "unchanged"
+      "version": "20261218170451",
+      "status": "new"
     }
   }
 }
